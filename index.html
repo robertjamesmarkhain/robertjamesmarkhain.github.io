@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof of View – Technical Reference | Robert James Mark Hain (RJ Mark)</title>
+<meta name="description" content="A technical reference to the Proof of View family of patents invented by Robert James Mark Hain (RJ Mark): how view records are hashed and anchored on a public blockchain.">
+<style>
+:root{--navy:#14213D;--gold:#C9A96E;--bronze:#7A5B2B;--slate:#2E3444;--cream:#F7F4EE;--sand:#F3EFE6;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--slate);font:17px/1.65 Georgia,"Times New Roman",serif}
+header{background:var(--navy);color:var(--white);padding:56px 24px 48px;text-align:center}
+header .kicker{font:600 13px/1 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+header h1{font-size:clamp(28px,5vw,42px);line-height:1.2;margin:14px auto 12px;max-width:820px}
+header p{margin:0 auto;max-width:640px;color:#d9dce4}
+header .rule{width:64px;height:2px;background:var(--gold);margin:22px auto 0}
+main{max-width:820px;margin:0 auto;padding:16px 24px 56px}
+section{padding:28px 0;border-bottom:1px solid #e4ddcf}
+h2{font-size:24px;color:var(--navy);margin:0 0 10px}
+h2 span{color:var(--gold);font:600 14px Arial,sans-serif;margin-right:8px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.flow div{background:var(--navy);color:var(--white);font:600 14px Arial,sans-serif;padding:8px 14px;border-radius:3px}
+.flow b{color:var(--gold);align-self:center;font-family:Arial}
+ol.steps{padding-left:22px}
+ol.steps li{margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--white);border-top:3px solid var(--gold);padding:16px;font-size:15.5px}
+.card h3{margin:0 0 6px;color:var(--navy);font-size:17px}
+table{width:100%;border-collapse:collapse;background:var(--white);font:15px/1.5 Arial,sans-serif;margin-top:12px}
+th{background:var(--navy);color:var(--white);text-align:left;padding:10px}
+td{padding:10px;border-bottom:1px solid var(--sand)}
+a{color:var(--bronze)}
+pre{background:var(--slate);color:#eef0f4;padding:18px;overflow-x:auto;font:14px/1.55 Consolas,Menlo,monospace;border-left:3px solid var(--gold)}
+.note{font:italic 14px Georgia,serif;color:var(--bronze)}
+ul.links{padding-left:20px}
+footer{background:var(--navy);color:#c9ccd6;text-align:center;padding:26px 24px;font:14px Arial,sans-serif}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Technical reference</div>
+  <h1>Proof of View: the patents of Robert James Mark Hain (RJ Mark)</h1>
+  <p>How a family of patents uses a public blockchain to make online views verifiable.</p>
+  <div class="rule"></div>
+</header>
+<main>
+<section>
+  <h2><span>01</span>The problem</h2>
+  <p>Advertisers pay for views, creators are judged by them and platforms report them. Yet view counts can be inflated by bots, click farms and fake traffic, and the people who rely on those numbers usually have no independent way to check them. Proof of View, invented by Robert James Mark Hain, is designed to close that gap.</p>
+</section>
+<section>
+  <h2><span>02</span>How it works</h2>
+  <div class="flow"><div>Record</div><b>→</b><div>Bundle</div><b>→</b><div>Hash</div><b>→</b><div>Anchor</div><b>→</b><div>Verify</div></div>
+  <ol class="steps">
+    <li><strong>Record.</strong> Each time content is viewed, the system creates a view record tied to a unique user ID.</li>
+    <li><strong>Bundle.</strong> View records are grouped together into a database "chunk".</li>
+    <li><strong>Hash.</strong> The chunk is turned into a hash: a short digital fingerprint that changes if any record inside it changes.</li>
+    <li><strong>Anchor.</strong> The hash is written to a public blockchain, where it cannot be quietly edited later.</li>
+    <li><strong>Verify.</strong> Anyone can recompute the hash from the view data and compare it with the blockchain. A match shows the records are unchanged.</li>
+  </ol>
+</section>
+<section>
+  <h2><span>03</span>Three branches of the family</h2>
+  <div class="cards">
+    <div class="card"><h3>A · The 2018 US filings</h3>The original Proof of View patent and the content-stake patent, which uses verified views to put a value on a content channel.</div>
+    <div class="card"><h3>B · The 2021 international filing</h3>Builds on the original with stake offerings and smart contracts, and extends Proof of View to Japan, South Korea and Eurasia.</div>
+    <div class="card"><h3>C · The NFT version</h3>Links non-fungible tokens to view verification, using smart contracts and a network of verifiers.</div>
+  </div>
+</section>
+<section>
+  <h2><span>04</span>Where the featured patents are</h2>
+  <table>
+    <tr><th>Patent</th><th>Office</th><th>Focus</th><th>Granted</th></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/us10956931b2/">US 10956931 B2</a></td><td>USA</td><td>Original Proof of View</td><td>2021</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/us11139977b2/">US 11139977 B2</a></td><td>USA</td><td>Stake offerings, smart contracts</td><td>2021</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/us11893638b2/">US 11893638 B2</a></td><td>USA</td><td>Content stake</td><td>2024</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/jp7668747b2/">JP 7668747 B2</a></td><td>Japan</td><td>Proof of View</td><td>2025</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/kr102487569b1/">KR 102487569 B1</a></td><td>South Korea</td><td>Proof of View</td><td>2023</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/kr102776300b1/">KR 102776300 B1</a></td><td>South Korea</td><td>Proof of View (divisional)</td><td>2025</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/ea045316b1/">EA 045316 B1</a></td><td>Eurasia</td><td>Proof of View</td><td>2023</td></tr>
+    <tr><td><a href="https://robertjamesmarkhain.com/patents/ea047944b1/">EA 047944 B1</a></td><td>Eurasia</td><td>Proof of View with NFTs</td><td>2024</td></tr>
+  </table>
+</section>
+<section>
+  <h2><span>05</span>A conceptual example</h2>
+  <p class="note">Illustration only, to show the idea of record → hash → compare. This is not the patented implementation.</p>
+<pre>views   = [ {user: "u-102", content: "video-7", time: "10:02"},
+            {user: "u-219", content: "video-7", time: "10:03"} ]
+
+chunk   = bundle(views)
+digest  = sha256(chunk)
+txId    = publicChain.write(digest)        // anchor
+
+// later, anyone can check:
+stored  = publicChain.read(txId)
+recheck = sha256(bundle(views))
+valid   = (stored == recheck)              // true if nothing was changed</pre>
+</section>
+<section>
+  <h2><span>06</span>Further reading</h2>
+  <ul class="links">
+    <li><a href="https://robertjamesmarkhain.com">Official website of Robert James Mark Hain</a></li>
+    <li><a href="https://medium.com/@robertjamesmarkhain/robert-james-mark-hain-proof-of-view-fake-views-da5769ce316d">Why view counts can't be trusted</a> (Medium)</li>
+    <li><a href="https://robertjamesmarkhain.substack.com/p/robert-james-mark-hain-proof-of-view-patent-timeline">The Proof of View patent timeline</a> (Substack)</li>
+    <li><a href="https://dev.to/robertjamesmarkhain/how-proof-of-view-works-hashing-view-records-and-anchoring-them-on-a-public-blockchain-586i">How Proof of View works, for developers</a> (Dev.to)</li>
+    <li><a href="https://robertjamesmarkhain.hashnode.dev/robert-james-mark-hain-content-stake-patent-us-11893638">The content-stake patent</a> (Hashnode)</li>
+    <li><a href="https://rjmark-patents.blogspot.com/2026/12/rj-mark-proof-of-view-patents-questions-answered.html">Common questions, answered</a> (Blogger)</li>
+    <li><a href="https://robertjamesmarkhain.wordpress.com/2026/12/23/robert-james-mark-hain-proof-of-view-patents-key-terms/">10 key terms in plain English</a> (WordPress)</li>
+    <li><a href="https://www.tumblr.com/rjmark-patents/836786651814658048/rj-mark-proof-of-view-patents-in-60-seconds">Proof of View in 60 seconds</a> (Tumblr)</li>
+  </ul>
+</section>
+</main>
+<footer>Managed by the team of Robert James Mark Hain (RJ Mark) · <a href="https://robertjamesmarkhain.com">robertjamesmarkhain.com</a></footer>
+</body>
+</html>
